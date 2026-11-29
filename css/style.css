@@ -1,7 +1,13 @@
 
-/* =========================
-   GLOBAL STYLES
-========================= */
+/* ========================================
+   ELITE ELECTRONICS
+   Complete Homepage CSS
+======================================== */
+
+
+/* ========================================
+   1. GLOBAL STYLES
+======================================== */
 
 * {
     margin: 0;
@@ -9,16 +15,25 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #ffffff;
     color: #111111;
+    line-height: 1.5;
+}
+
+button {
+    font-family: inherit;
 }
 
 
-/* =========================
-   NAVBAR
-========================= */
+/* ========================================
+   2. NAVBAR
+======================================== */
 
 .navbar {
     display: flex;
@@ -31,7 +46,7 @@ body {
     border-bottom: 1px solid #eeeeee;
 }
 
-/* LOGO */
+/* Logo */
 
 .logo {
     font-size: 25px;
@@ -39,11 +54,11 @@ body {
     letter-spacing: -1px;
 }
 
-
-/* NAVIGATION LINKS */
+/* Navigation Links */
 
 .nav-links {
     display: flex;
+    align-items: center;
     gap: 30px;
 }
 
@@ -58,8 +73,7 @@ body {
     color: #888888;
 }
 
-
-/* NAVBAR BUTTONS */
+/* Navbar Buttons */
 
 .nav-actions {
     display: flex;
@@ -85,13 +99,12 @@ body {
 }
 
 
-/* =========================
-   HERO SECTION
-========================= */
+/* ========================================
+   3. HERO SECTION
+======================================== */
 
 .hero {
     margin: 30px 7%;
-
     min-height: 430px;
 
     display: flex;
@@ -103,13 +116,11 @@ body {
     border-radius: 12px;
 }
 
-/* HERO CONTENT */
-
 .hero-content {
     max-width: 600px;
 }
 
-/* HERO LABEL */
+/* Hero Label */
 
 .hero-label {
     font-size: 12px;
@@ -118,18 +129,16 @@ body {
     color: #777777;
 }
 
-/* HERO HEADING */
+/* Hero Heading */
 
 .hero h1 {
     font-size: 52px;
     line-height: 1.15;
-
     margin: 20px 0;
-
     letter-spacing: -2px;
 }
 
-/* HERO DESCRIPTION */
+/* Hero Description */
 
 .hero-description {
     font-size: 16px;
@@ -137,11 +146,10 @@ body {
     color: #666666;
 }
 
-/* SHOP NOW BUTTON */
+/* Shop Now Button */
 
 #shopNowBtn {
     margin-top: 25px;
-
     padding: 15px 30px;
 
     background-color: #111111;
@@ -162,78 +170,10 @@ body {
     transform: translateY(-2px);
 }
 
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
 
-@media (max-width: 768px) {
-
-    .navbar {
-        flex-wrap: wrap;
-        gap: 18px;
-    }
-
-    .nav-links {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-        gap: 18px;
-    }
-
-    .hero {
-        padding: 40px 25px;
-        min-height: 350px;
-    }
-
-    .hero h1 {
-        font-size: 36px;
-    }
-
-}
-
-@media (max-width: 480px) {
-
-    .navbar {
-        padding: 18px 5%;
-    }
-
-    .logo {
-        font-size: 21px;
-    }
-
-    .nav-links {
-        gap: 12px;
-    }
-
-    .nav-links a {
-        font-size: 12px;
-    }
-
-    .nav-actions button {
-        padding: 8px 12px;
-        font-size: 12px;
-    }
-
-    .hero {
-        margin: 20px 5%;
-        padding: 35px 20px;
-    }
-
-    .hero h1 {
-        font-size: 30px;
-    }
-
-}
-
-/* =========================
-   PRODUCT SECTION
-========================= */
-
-.products-section {
-    padding: 60px 7%;
-}
-
-/* SECTION HEADING */
+/* ========================================
+   4. COMMON SECTION HEADING
+======================================== */
 
 .section-heading {
     margin-bottom: 35px;
@@ -251,7 +191,65 @@ body {
 }
 
 
-/* PRODUCT GRID */
+/* ========================================
+   5. CATEGORY SECTION
+======================================== */
+
+.categories-section {
+    padding: 60px 7%;
+}
+
+/* Category Grid */
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Category Card */
+
+.category-card {
+    padding: 30px 22px;
+
+    background-color: #f7f7f7;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-card h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.category-card p {
+    color: #777777;
+    font-size: 14px;
+}
+
+.category-card:hover {
+    background-color: #111111;
+    color: #ffffff;
+    transform: translateY(-5px);
+}
+
+.category-card:hover p {
+    color: #cccccc;
+}
+
+
+/* ========================================
+   6. PRODUCTS SECTION
+======================================== */
+
+.products-section {
+    padding: 60px 7%;
+}
+
+/* Product Grid */
 
 .product-container {
     display: grid;
@@ -259,8 +257,7 @@ body {
     gap: 25px;
 }
 
-
-/* PRODUCT CARD */
+/* Product Card */
 
 .product-card {
     padding: 15px;
@@ -273,9 +270,6 @@ body {
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
-
-/* CARD HOVER */
-
 .product-card:hover {
     transform: translateY(-5px);
 
@@ -283,7 +277,7 @@ body {
 }
 
 
-/* PRODUCT IMAGE */
+/* Product Image */
 
 .product-image {
     width: 100%;
@@ -309,7 +303,7 @@ body {
 }
 
 
-/* PRODUCT DETAILS */
+/* Product Details */
 
 .product-category {
     margin-top: 18px;
@@ -337,7 +331,7 @@ body {
 }
 
 
-/* ADD TO CART BUTTON */
+/* Add to Cart Button */
 
 .add-cart-btn {
     width: 100%;
@@ -362,24 +356,205 @@ body {
 }
 
 
-/* PRODUCT RESPONSIVENESS */
+/* ========================================
+   7. FOOTER
+======================================== */
+
+footer {
+    margin-top: 50px;
+    padding: 55px 7% 20px;
+
+    background-color: #111111;
+    color: #ffffff;
+}
+
+/* Footer Content */
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+
+    padding-bottom: 40px;
+}
+
+/* Footer Brand */
+
+.footer-brand h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.footer-brand p {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+/* Footer Links */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #aaaaaa;
+    font-size: 14px;
+
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+    padding-top: 20px;
+    border-top: 1px solid #333333;
+
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #888888;
+    font-size: 13px;
+}
+
+
+/* ========================================
+   8. TABLET RESPONSIVENESS
+======================================== */
 
 @media (max-width: 1000px) {
 
+    .category-container,
     .product-container {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .hero h1 {
+        font-size: 44px;
+    }
+
 }
 
-@media (max-width: 550px) {
 
+/* ========================================
+   9. MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    /* Hero */
+
+    .hero {
+        margin: 20px 5%;
+        padding: 40px 25px;
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    /* Sections */
+
+    .categories-section,
     .products-section {
         padding: 40px 5%;
     }
 
+    /* Footer */
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* ========================================
+   10. SMALL MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-actions button {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 35px 20px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .category-container,
     .product-container {
         grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
     }
 
 }
