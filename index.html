@@ -1,14 +1,156 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elite Electronics</title>
+
+    <title>Elite Electronics | Premium Gadgets</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-    <h1>Welcome to Elite Electronics </h1>
-    <p>your destination for electronics Purchase</p>
-    
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            Elite Electronics.
+        </div>
+
+        <nav class="nav-links">
+            <a href="#">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#footer">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <button id="wishlistBtn">
+                Wishlist
+            </button>
+
+            <button id="cartBtn">
+                Cart (<span id="cartCount">0</span>)
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-label">
+                DISCOVER THE FUTURE
+            </p>
+
+            <h1>
+                Technology that<br>
+                moves you forward.
+            </h1>
+
+            <p class="hero-description">
+                Discover premium smartphones,
+                laptops and gadgets at Elite Electronics.
+            </p>
+
+            <button id="shopNowBtn">
+                Shop Now
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES SECTION -->
+    <section class="categories-section" id="categories">
+
+        <div class="section-heading">
+
+            <h2>Shop by Category</h2>
+
+            <p>Explore our product collections.</p>
+
+        </div>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <h3>Smartphones</h3>
+                <p>Explore latest mobiles</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Laptops</h3>
+                <p>Power your productivity</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Headphones</h3>
+                <p>Experience better sound</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Smart Gadgets</h3>
+                <p>Upgrade your lifestyle</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS SECTION -->
+    <main>
+
+        <section class="products-section" id="products">
+
+            <div class="section-heading">
+
+                <h2>Featured Products</h2>
+
+                <p>Our handpicked electronics collection.</p>
+
+            </div>
+
+            <!-- JavaScript will insert products here -->
+
+            <div class="product-container" id="productContainer">
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer id="footer">
+
+        <h2>Elite Electronics.</h2>
+
+        <p>
+            Your destination for premium electronics.
+        </p>
+
+        <p>
+            © 2026 Elite Electronics. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/app.js"></script>
+
 </body>
 </html>
