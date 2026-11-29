@@ -74,3 +74,68 @@ const products = [
 
 console.log(products);
 console.table(products);
+
+
+/* =================================
+   ELITE ELECTRONICS
+   DYNAMIC PRODUCT RENDERING
+================================= */
+
+// Select the product container
+
+const productContainer = document.getElementById("productContainer");
+
+
+// Create a function to display products
+
+function displayProducts() {
+
+    // Generate product cards using map()
+
+    const productHTML = products.map((product) => {
+
+        return `
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="${product.image}"
+                        alt="${product.name}"
+                    >
+
+                </div>
+
+                <p class="product-category">
+                    ${product.category}
+                </p>
+
+                <h3>${product.name}</h3>
+
+                <p class="product-rating">
+                    ⭐ ${product.rating} / 5
+                </p>
+
+                <p class="product-price">
+                    ₹${product.price.toLocaleString("en-IN")}
+                </p>
+
+                <button class="add-cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+        `;
+
+    });
+
+    // Insert all product cards into HTML
+
+    productContainer.innerHTML = productHTML.join("");
+
+}
+
+
+// Call the function
+
+displayProducts();
